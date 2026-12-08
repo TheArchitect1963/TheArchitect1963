@@ -1,16 +1,13 @@
-## Hi there 👋
+## Olá! 👋
 
-<!--
-**TheArchitect1963/TheArchitect1963** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Meu nome é Nia, sou uma programadora brasileira.
 
-Here are some ideas to get you started:
+Foco principalmente em backend com prioridade em Python, também criando projetos novos com frontend focando em HTML, CSS.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Utilizo mais ferramentas open source como Libreoffice para catalogar ideias e testes para projetos maiores.
+
+Pretendo expandir meu domínio de habilidades com linguagens como Rust e desenvolver projetos dedicados a seguir a filosofia UNIX, focados em uma tarefa e alcançando excelência nela.<br/>
+Ferramentas de uso mais frequente:
+-[]  VSCodium
+-[]  Kitty
+-[]  Xed
